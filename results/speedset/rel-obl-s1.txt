@@ -1,0 +1,7 @@
+gl-rel-obl-s1: 91 answers, 49890 tokens, 403.3 s wall
+  code  n=40  median  145.3 tok/s  pooled  140.9 tok/s  median ttft   136 ms
+  data  n= 8  median  143.2 tok/s  pooled  138.2 tok/s  median ttft   136 ms
+  edit  n=12  median  371.3 tok/s  pooled  320.1 tok/s  median ttft   363 ms
+  prose n=12  median   72.2 tok/s  pooled   74.7 tok/s  median ttft   136 ms
+  tool  n=12  median  126.5 tok/s  pooled  130.9 tok/s  median ttft   309 ms
+  all   n=91  median  139.1 tok/s  pooled  129.4 tok/s  median ttft   136 ms

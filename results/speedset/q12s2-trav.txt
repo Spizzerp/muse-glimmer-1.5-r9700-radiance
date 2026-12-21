@@ -1,0 +1,7 @@
+gl-q12s2-trav: 91 answers, 50257 tokens, 406.6 s wall
+  code  n=40  median  160.2 tok/s  pooled  157.8 tok/s  median ttft   136 ms
+  data  n= 8  median  162.9 tok/s  pooled  149.5 tok/s  median ttft   136 ms
+  edit  n=12  median  359.1 tok/s  pooled  323.4 tok/s  median ttft   362 ms
+  prose n=12  median   80.7 tok/s  pooled   85.3 tok/s  median ttft   136 ms
+  tool  n=12  median   86.2 tok/s  pooled   86.6 tok/s  median ttft   309 ms
+  all   n=91  median  152.7 tok/s  pooled  129.3 tok/s  median ttft   137 ms

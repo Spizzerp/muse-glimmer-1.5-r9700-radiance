@@ -1,0 +1,7 @@
+gl-q8s-iq4rs: 91 answers, 50334 tokens, 406.7 s wall
+  code  n=40  median  169.1 tok/s  pooled  159.0 tok/s  median ttft   130 ms
+  data  n= 8  median  194.5 tok/s  pooled  167.4 tok/s  median ttft   130 ms
+  edit  n=12  median  382.1 tok/s  pooled  347.3 tok/s  median ttft   361 ms
+  prose n=12  median   74.2 tok/s  pooled   78.6 tok/s  median ttft   144 ms
+  tool  n=12  median   87.3 tok/s  pooled   85.6 tok/s  median ttft   305 ms
+  all   n=91  median  151.7 tok/s  pooled  129.3 tok/s  median ttft   130 ms

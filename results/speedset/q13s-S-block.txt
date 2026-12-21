@@ -1,0 +1,7 @@
+gl-q13s-S-block: 91 answers, 50899 tokens, 379.7 s wall
+  code  n=40  median  183.2 tok/s  pooled  169.1 tok/s  median ttft   130 ms
+  data  n= 8  median  200.2 tok/s  pooled  192.9 tok/s  median ttft   130 ms
+  edit  n=12  median  380.9 tok/s  pooled  352.7 tok/s  median ttft   361 ms
+  prose n=12  median   95.7 tok/s  pooled   95.3 tok/s  median ttft   130 ms
+  tool  n=12  median   94.5 tok/s  pooled   93.1 tok/s  median ttft   305 ms
+  all   n=91  median  160.3 tok/s  pooled  140.5 tok/s  median ttft   130 ms

@@ -1,0 +1,11 @@
+Muse Glimmer 1.5 30B on a Radeon AI PRO R9700 through radiance
+This repository contains two source patches for radiance (Apache License 2.0,
+codeberg.org/StillDeadcode/radiance), a build script, a launcher, conversion, calibration and measurement
+tools, and results. It contains no radiance source beyond the patched lines and their context, no model
+weights and no AMD software; build.sh downloads radiance and two of its open pull requests from its publisher.
+
+templates/danielkgr-chat-template.jinja is the chat template carried by Danielkgr's IQ4R conversion
+(huggingface.co/Danielkgr/Muse-Glimmer-1.5-30B-IQ4R-Radiance), itself Meta's Muse Glimmer 1.5 template
+(Apache License 2.0) with small changes; recipes/danielkgr-base.recipe is that file's conversion recipe as
+`rad-info --recipe` prints it. tools/data/prompts-test.json, tools/speedset.py and tools/stepprof.py come from
+the Qwen4-35B-A3B R9700 repository by the same author.

@@ -1,0 +1,7 @@
+gl-rel-final-s1: 91 answers, 50899 tokens, 380.0 s wall
+  code  n=40  median  183.0 tok/s  pooled  168.9 tok/s  median ttft   130 ms
+  data  n= 8  median  200.3 tok/s  pooled  192.8 tok/s  median ttft   130 ms
+  edit  n=12  median  380.8 tok/s  pooled  352.5 tok/s  median ttft   361 ms
+  prose n=12  median   95.6 tok/s  pooled   95.3 tok/s  median ttft   130 ms
+  tool  n=12  median   94.5 tok/s  pooled   93.0 tok/s  median ttft   305 ms
+  all   n=91  median  159.9 tok/s  pooled  140.4 tok/s  median ttft   131 ms

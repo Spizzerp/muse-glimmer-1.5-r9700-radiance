@@ -1,0 +1,7 @@
+gl-rel-stock-s1: 91 answers, 50296 tokens, 452.0 s wall
+  code  n=40  median  152.3 tok/s  pooled  145.0 tok/s  median ttft   138 ms
+  data  n= 8  median  152.8 tok/s  pooled  145.1 tok/s  median ttft   138 ms
+  edit  n=12  median  360.1 tok/s  pooled  312.0 tok/s  median ttft   364 ms
+  prose n=12  median   65.9 tok/s  pooled   69.6 tok/s  median ttft   153 ms
+  tool  n=12  median   74.3 tok/s  pooled   75.3 tok/s  median ttft   312 ms
+  all   n=91  median  134.5 tok/s  pooled  115.9 tok/s  median ttft   138 ms

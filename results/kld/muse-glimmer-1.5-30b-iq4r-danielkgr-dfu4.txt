@@ -1,0 +1,78 @@
+I kld: scoring 75520 positions over 68 documents against /kld-ref (muse-glimmer-1.5-30b-iq8r-ref.rad, the whole vocabulary)
+I kld: 28249 / 75520 positions, 22 / 68 documents, 15 s
+I kld: 52972 / 75520 positions, 44 / 68 documents, 30 s
+I kld: 57948 / 75520 positions, 50 / 68 documents, 45 s
+I kld: 59348 / 75520 positions, 52 / 68 documents, 60 s
+I kld: 68464 / 75520 positions, 62 / 68 documents, 76 s
+I kld: 68 documents in 81 s, 0 preemption(s)
+I kld: muse-glimmer-1.5-30b-iq4r-danielkgr-dfu4.rad against muse-glimmer-1.5-30b-iq8r-ref.rad, 75520 positions over 68 documents
+I kld: KLD mean 0.013903  median 0.000031  p99 0.20871  p99.9 0.6657  p99.99 2.0137  max 15.2881
+I kld: top-1 agreement 97.059%   PPL 1.2934 vs reference 1.3099 (x0.9874)
+I kld:   code-1                     1398 pos  mean 0.00886  median 0.000002  p99 0.1554  p99.9 0.4034  top-1 97.85%
+I kld:   code-10                     909 pos  mean 0.00414  median 0.000004  p99 0.0652  p99.9 0.1256  top-1 98.46%
+I kld:   code-103                   1326 pos  mean 0.01246  median 0.000003  p99 0.2122  p99.9 0.4606  top-1 96.38%
+I kld:   code-108                    906 pos  mean 0.00704  median 0.000025  p99 0.0916  p99.9 0.2670  top-1 98.12%
+I kld:   code-110                   1400 pos  mean 0.00408  median 0.000001  p99 0.0929  p99.9 0.1829  top-1 98.71%
+I kld:   code-112                   1400 pos  mean 0.00520  median 0.000004  p99 0.0992  p99.9 0.2289  top-1 99.00%
+I kld:   code-117                   1400 pos  mean 0.01438  median 0.000068  p99 0.2087  p99.9 0.6565  top-1 96.43%
+I kld:   code-125                   1400 pos  mean 0.01454  median 0.000066  p99 0.1881  p99.9 0.5290  top-1 96.79%
+I kld:   code-129                   1400 pos  mean 0.01384  median 0.000005  p99 0.2184  p99.9 0.4328  top-1 97.50%
+I kld:   code-130                   1400 pos  mean 0.00796  median 0.000006  p99 0.1360  p99.9 0.4349  top-1 98.57%
+I kld:   code-137                   1399 pos  mean 0.00619  median 0.000000  p99 0.1221  p99.9 0.3136  top-1 98.71%
+I kld:   code-14                    1400 pos  mean 0.00385  median 0.000001  p99 0.0672  p99.9 0.4511  top-1 99.29%
+I kld:   code-141                    836 pos  mean 0.00600  median 0.000001  p99 0.1066  p99.9 0.2898  top-1 98.92%
+I kld:   code-146                   1399 pos  mean 0.00461  median 0.000001  p99 0.0840  p99.9 0.1664  top-1 98.78%
+I kld:   code-151                    860 pos  mean 0.01019  median 0.000011  p99 0.1321  p99.9 0.3211  top-1 96.86%
+I kld:   code-155                   1329 pos  mean 0.01534  median 0.000129  p99 0.2070  p99.9 0.5247  top-1 96.16%
+I kld:   code-167                   1400 pos  mean 0.01894  median 0.001882  p99 0.2041  p99.9 0.6120  top-1 94.86%
+I kld:   code-168                   1184 pos  mean 0.00511  median 0.000003  p99 0.0639  p99.9 0.2739  top-1 98.65%
+I kld:   code-17                    1400 pos  mean 0.00969  median 0.000000  p99 0.1873  p99.9 0.6093  top-1 98.07%
+I kld:   code-172                    430 pos  mean 0.00392  median 0.000019  p99 0.0539  p99.9 0.0853  top-1 97.67%
+I kld:   code-173                   1400 pos  mean 0.02246  median 0.000577  p99 0.2967  p99.9 1.2773  top-1 95.50%
+I kld:   code-196                    981 pos  mean 0.00683  median 0.000006  p99 0.1205  p99.9 0.4497  top-1 97.96%
+I kld:   code-198                   1400 pos  mean 0.00562  median 0.000002  p99 0.0989  p99.9 0.3734  top-1 98.79%
+I kld:   code-208                   1400 pos  mean 0.01865  median 0.002219  p99 0.2373  p99.9 0.4441  top-1 96.07%
+I kld:   code-211                   1166 pos  mean 0.01392  median 0.000020  p99 0.2274  p99.9 0.6738  top-1 97.26%
+I kld:   code-28                     593 pos  mean 0.00353  median 0.000009  p99 0.0591  p99.9 0.1293  top-1 98.31%
+I kld:   code-4                     1399 pos  mean 0.00661  median 0.000007  p99 0.1269  p99.9 0.5829  top-1 98.86%
+I kld:   code-55                    1399 pos  mean 0.01744  median 0.000917  p99 0.1945  p99.9 0.5790  top-1 96.57%
+I kld:   code-62                     857 pos  mean 0.00490  median 0.000005  p99 0.0919  p99.9 0.2180  top-1 99.18%
+I kld:   code-72                     969 pos  mean 0.00567  median 0.000004  p99 0.0847  p99.9 0.3894  top-1 98.86%
+I kld:   code-78                    1400 pos  mean 0.00851  median 0.000022  p99 0.1493  p99.9 0.3762  top-1 97.79%
+I kld:   code-80                    1400 pos  mean 0.01271  median 0.000034  p99 0.1568  p99.9 1.5064  top-1 97.64%
+I kld:   code-81                    1141 pos  mean 0.01392  median 0.000005  p99 0.2184  p99.9 0.6084  top-1 97.63%
+I kld:   code-9                     1399 pos  mean 0.01237  median 0.000003  p99 0.2842  p99.9 0.7392  top-1 98.00%
+I kld:   code-95                    1400 pos  mean 0.01580  median 0.000322  p99 0.2039  p99.9 0.3661  top-1 96.00%
+I kld:   code-98                     639 pos  mean 0.00755  median 0.000073  p99 0.0947  p99.9 0.1678  top-1 98.44%
+I kld:   data-375                   1370 pos  mean 0.01136  median 0.000008  p99 0.1684  p99.9 0.4711  top-1 96.57%
+I kld:   data-376                   1174 pos  mean 0.00230  median 0.000000  p99 0.0606  p99.9 0.1928  top-1 99.57%
+I kld:   data-378                    833 pos  mean 0.02757  median 0.000036  p99 0.5906  p99.9 1.7979  top-1 96.40%
+I kld:   data-380                    419 pos  mean 0.02212  median 0.000243  p99 0.3223  p99.9 1.3235  top-1 96.42%
+I kld:   edit-284                    954 pos  mean 0.00023  median 0.000000  p99 0.0002  p99.9 0.0151  top-1 100.00%
+I kld:   edit-287                   1400 pos  mean 0.02202  median 0.003385  p99 0.2496  p99.9 0.5270  top-1 95.14%
+I kld:   edit-303                   1400 pos  mean 0.01114  median 0.000037  p99 0.1190  p99.9 0.2530  top-1 97.14%
+I kld:   edit-305                   1400 pos  mean 0.00829  median 0.000000  p99 0.1893  p99.9 0.5172  top-1 98.64%
+I kld:   edit-309                   1400 pos  mean 0.02707  median 0.000087  p99 0.3201  p99.9 0.7703  top-1 95.43%
+I kld:   edit-317                    818 pos  mean 0.00725  median 0.000000  p99 0.1777  p99.9 0.3959  top-1 99.14%
+I kld:   edit-320                   1161 pos  mean 0.00854  median 0.000004  p99 0.1551  p99.9 0.3909  top-1 98.28%
+I kld:   long-404                    700 pos  mean 0.01517  median 0.001455  p99 0.1041  p99.9 0.8481  top-1 97.43%
+I kld:   long-405                    700 pos  mean 0.01651  median 0.000132  p99 0.2823  p99.9 0.4620  top-1 96.57%
+I kld:   long-418                    700 pos  mean 0.00624  median 0.000004  p99 0.0995  p99.9 0.4604  top-1 98.43%
+I kld:   long-427                    700 pos  mean 0.03261  median 0.003150  p99 0.3476  p99.9 0.5549  top-1 93.86%
+I kld:   long-434                    700 pos  mean 0.01405  median 0.000092  p99 0.2144  p99.9 0.3866  top-1 96.86%
+I kld:   long-438                    700 pos  mean 0.01035  median 0.000014  p99 0.1207  p99.9 0.7148  top-1 97.29%
+I kld:   long-439                    700 pos  mean 0.03187  median 0.004958  p99 0.2724  p99.9 0.4736  top-1 92.43%
+I kld:   long-440                    700 pos  mean 0.01308  median 0.001442  p99 0.1585  p99.9 0.2738  top-1 96.00%
+I kld:   long-447                    700 pos  mean 0.02282  median 0.001865  p99 0.2845  p99.9 0.6705  top-1 94.43%
+I kld:   prose-326                   416 pos  mean 0.04589  median 0.005481  p99 0.5058  p99.9 0.7881  top-1 94.71%
+I kld:   prose-329                   249 pos  mean 0.05248  median 0.008590  p99 0.4475  p99.9 0.6669  top-1 91.57%
+I kld:   prose-332                  1400 pos  mean 0.03258  median 0.000395  p99 0.4237  p99.9 4.8703  top-1 98.64%
+I kld:   prose-338                   733 pos  mean 0.03081  median 0.001176  p99 0.3797  p99.9 1.5508  top-1 93.32%
+I kld:   prose-353                   821 pos  mean 0.03483  median 0.003108  p99 0.3668  p99.9 1.0302  top-1 92.45%
+I kld:   prose-359                  1400 pos  mean 0.04344  median 0.003205  p99 0.4752  p99.9 1.0072  top-1 93.29%
+I kld:   tool-240                   1400 pos  mean 0.01367  median 0.001275  p99 0.1344  p99.9 0.2655  top-1 95.71%
+I kld:   tool-241                   1384 pos  mean 0.01577  median 0.000077  p99 0.2308  p99.9 0.4694  top-1 96.10%
+I kld:   tool-255                   1384 pos  mean 0.01570  median 0.000622  p99 0.1682  p99.9 0.4728  top-1 95.45%
+I kld:   tool-256                   1400 pos  mean 0.02028  median 0.005175  p99 0.2093  p99.9 0.3727  top-1 94.71%
+I kld:   tool-264                   1400 pos  mean 0.01526  median 0.001952  p99 0.1563  p99.9 0.3454  top-1 95.29%
+I kld:   tool-267                   1385 pos  mean 0.01602  median 0.000212  p99 0.2505  p99.9 0.4563  top-1 96.17%

@@ -1,0 +1,93 @@
+BetterBench 0.6.1 · corpus v1.0 · 29 prompts in 8 categories
+phases: decode, prefill, concurrency
+3 warmup + 20 measured passes per category
+model max context: 200000 tokens (auto-detected from /v1/models)
+output: runs/20261221-113940-rel-obl-think/results.json
+[single] chat: warmup 3 + 20 runs
+[single] code: warmup 3 + 20 runs
+[single] file_edit: warmup 3 + 20 runs
+[single] json: warmup 3 + 20 runs
+[single] math: warmup 3 + 20 runs
+[single] prose: warmup 3 + 20 runs
+[single] reasoning: warmup 3 + 20 runs
+[single] summarization: warmup 3 + 20 runs
+[prefill] depth ~2000 tok: warmup 2 + 8
+[prefill] depth ~8000 tok: warmup 2 + 8
+[prefill] depth ~16000 tok: warmup 2 + 8
+[prefill] depth ~32000 tok: warmup 2 + 8
+[prefill] depth ~64000 tok: warmup 2 + 8
+[concurrency] level 1: 48 requests
+[concurrency] level 2: 48 requests
+[concurrency] level 4: 48 requests
+
+wrote runs/20261221-113940-rel-obl-think/results.json
+# BetterBench report
+
+- **endpoint**: `http://127.0.0.1:18993/v1`  ·  **model**: `glimmer`  ·  **host**: redacted
+- **corpus**: v1.0  ·  **sampling**: temp 0.7  ·  **passes/cat**: 20  ·  prefix-cache: cold (nonce)
+
+## Single-stream (batch = 1)
+
+This server packs several tokens into one stream update (speculative decoding), so there is no per-token latency to report — the tokens in an update arrive together. **update p50/p99** is the measured wall-clock gap between updates (p99 is the stutter); **tok/update** is how many tokens land per update. TTFT in ms; decode = per-run tok/s.
+
+| category | passes | TTFT p50 | TTFT p99 | update p50 (ms) | update p99 (ms) | tok/update | decode t/s (med) | ±IQR | CV |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| chat | 20 | 175.8 | 176.7† | 35.6 | 36.6 | 2.81 | 73.5 | 13.5 | 26.3% |
+| code | 20 | 174.4 | 200.1† | 36.0 | 37.8 | 4.21 | 111.0 | 86.0 | 36.2% |
+| file_edit | 20 | 176.3 | 197.5† | 36.0 | 37.8 | 4.66 | 135.2 | 56.5 | 29.5% |
+| json | 20 | 174.8 | 206.5† | 35.5 | 36.8 | 4.60 | 147.5 | 61.4 | 27.6% |
+| math | 20 | 173.6 | 176.4† | 36.0 | 38.0 | 4.93 | 149.0 | 34.4 | 16.7% |
+| prose | 20 | 174.5 | 207.3† | 36.0 | 37.9 | 2.27 | 60.8 | 9.4 | 19.9% |
+| reasoning | 20 | 174.3 | 208.0† | 36.2 | 37.9 | 2.56 | 75.5 | 67.1 | 40.8% |
+| summarization | 20 | 176.7 | 207.1† | 35.7 | 36.8 | 4.22 | 125.7 | 22.8 | 20.0% |
+
+**Combined (weighted code:0.3, reasoning:0.2, prose:0.15, json:0.15, file_edit:0.1, summarization:0.1)** — decode t/s median ≈ **105.7**, update p99 ≈ **37.6 ms**, TTFT p50 ≈ **175 ms**
+
+*160 of 160 runs streamed several tokens per update (`chunk_token_mismatch`). Per-token ITL is not reported for them — see METHODOLOGY.md §chunk-token.*
+
+## Reasoning / answer split
+
+A per-token rate cannot see how much of a run was spent thinking. Two configs with identical decode t/s can take very different times to reach an answer. **TTFA** is time to the first *answer* token — the wait a reader actually feels.
+
+| category | runs w/ split | reasoning share (est) | TTFA p50 (ms) | never reached answer |
+|---|--:|--:|--:|--:|
+| chat | 20/20 | 77% | 1274.3 | 14/20 |
+| code | 20/20 | 53% | 2347.8 | 4/20 |
+| file_edit | 20/20 | 98% | 809.8 | 13/20 |
+| json | 20/20 | 56% | 806.3 | 5/20 |
+| math | 20/20 | 71% | 1266.4 | 5/20 |
+| prose | 20/20 | 63% | 351.1 | 11/20 |
+| reasoning | 20/20 | 68% | 648.7 | 12/20 |
+| summarization | 20/20 | 64% | 1240.4 | 4/20 |
+
+*A `—` means too few runs reached an answer to say (fewer than 5, or under half the passes). Runs cut off before any answer began are counted, not folded in: crediting their output as an answer would flatter the result. Token counts are apportioned by character count, so the share is an estimate — punctuation-dense answers (json, code) are under-counted.*
+
+*Stopped at `max_tokens`: **98/160** runs (61%). On a thinking model a truncated run measures the thinking phase, not a complete answer.*
+
+## Concurrency sweep
+
+| level | ok/req | aggregate t/s | TTFT p50 | TTFT p99 | per-req decode t/s (med) |
+|--:|--:|--:|--:|--:|--:|
+| 1 | 48/48 | 96.1 | 174.7 | 207.3† | 125.9 |
+| 2 | 48/48 | 151.9 | 225.8 | 269.8† | 95.4 |
+| 4 | 48/48 | 197.4 | 332.8 | 395.6† | 65.7 |
+
+## Prompt processing (prefill) sweep
+
+Prefill throughput = prompt tokens ÷ TTFT, at increasing input depth (tiny decode, cold prefix cache). PP t/s columns: 1% low / median / 99% high.
+
+| target depth | prompt tokens (med) | TTFT p50 (ms) | PP t/s 1% low | PP t/s median | PP t/s 99% high |
+|--:|--:|--:|--:|--:|--:|
+| 2000 | 1662 | 593.2 | 2700.2† | 2767.7 | 2804.8† |
+| 8000 | 6042 | 2107.8 | 2807.2† | 2883.2 | 2896.7† |
+| 16000 | 11928 | 4176.5 | 2853.5† | 2855.8 | 2861.5† |
+| 32000 | 23703 | 8593.7 | 2756.3† | 2761.5 | 2766.5† |
+| 64000 | 47200 | 18464.0 | 2556.0† | 2558.1 | 2567.2† |
+
+---
+*† this percentile rests on fewer samples than `n · tail ≥ 5` requires — a p99 needs 500 observations, and 20 passes give 20. Read it as "roughly the worst observed", not as a percentile. The full list is under `sample_gate` in `results.json`.*
+
+*Generated by BetterBench. See METHODOLOGY.md §sample-size.*
+
+wrote runs/20261221-113940-rel-obl-think/results.html  —  open it in a browser for the charted report:
+    file://runs/20261221-113940-rel-obl-think/results.html

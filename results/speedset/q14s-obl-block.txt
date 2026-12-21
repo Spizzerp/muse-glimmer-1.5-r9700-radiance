@@ -1,0 +1,7 @@
+gl-q14s-obl-block: 91 answers, 49896 tokens, 416.8 s wall
+  code  n=40  median  149.1 tok/s  pooled  145.2 tok/s  median ttft   136 ms
+  data  n= 8  median  155.1 tok/s  pooled  147.0 tok/s  median ttft   136 ms
+  edit  n=12  median  342.1 tok/s  pooled  308.2 tok/s  median ttft   363 ms
+  prose n=12  median   73.4 tok/s  pooled   78.8 tok/s  median ttft   136 ms
+  tool  n=12  median   80.8 tok/s  pooled   92.1 tok/s  median ttft   309 ms
+  all   n=91  median  141.6 tok/s  pooled  125.0 tok/s  median ttft   137 ms

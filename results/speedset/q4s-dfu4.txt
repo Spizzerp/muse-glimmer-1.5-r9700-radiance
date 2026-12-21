@@ -1,0 +1,7 @@
+gl-q4s-dfu4: 91 answers, 49900 tokens, 423.5 s wall
+  code  n=40  median  153.3 tok/s  pooled  156.1 tok/s  median ttft   136 ms
+  data  n= 8  median  175.9 tok/s  pooled  157.7 tok/s  median ttft   136 ms
+  edit  n=12  median  380.2 tok/s  pooled  320.0 tok/s  median ttft   363 ms
+  prose n=12  median   75.3 tok/s  pooled   73.1 tok/s  median ttft   136 ms
+  tool  n=12  median   77.7 tok/s  pooled   78.1 tok/s  median ttft   309 ms
+  all   n=91  median  144.2 tok/s  pooled  123.0 tok/s  median ttft   136 ms

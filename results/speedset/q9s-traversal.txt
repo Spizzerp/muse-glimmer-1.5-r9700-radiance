@@ -1,0 +1,7 @@
+gl-q9s-traversal: 91 answers, 49123 tokens, 404.8 s wall
+  code  n=40  median  157.4 tok/s  pooled  151.2 tok/s  median ttft   136 ms
+  data  n= 8  median  160.1 tok/s  pooled  157.1 tok/s  median ttft   136 ms
+  edit  n=12  median  371.5 tok/s  pooled  341.7 tok/s  median ttft   363 ms
+  prose n=12  median   71.2 tok/s  pooled   82.4 tok/s  median ttft   137 ms
+  tool  n=12  median   88.8 tok/s  pooled   87.1 tok/s  median ttft   309 ms
+  all   n=91  median  139.1 tok/s  pooled  127.0 tok/s  median ttft   137 ms

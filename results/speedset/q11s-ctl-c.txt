@@ -1,0 +1,7 @@
+gl-q11s-ctl-c: 91 answers, 50445 tokens, 444.1 s wall
+  code  n=40  median  148.7 tok/s  pooled  149.3 tok/s  median ttft   136 ms
+  data  n= 8  median  164.5 tok/s  pooled  159.0 tok/s  median ttft   136 ms
+  edit  n=12  median  367.5 tok/s  pooled  329.1 tok/s  median ttft   363 ms
+  prose n=12  median   68.3 tok/s  pooled   69.5 tok/s  median ttft   136 ms
+  tool  n=12  median   78.0 tok/s  pooled   77.2 tok/s  median ttft   309 ms
+  all   n=91  median  140.4 tok/s  pooled  118.4 tok/s  median ttft   136 ms

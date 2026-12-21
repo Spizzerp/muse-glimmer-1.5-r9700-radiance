@@ -1,0 +1,7 @@
+gl-q9s-suffix: 91 answers, 50449 tokens, 459.2 s wall
+  code  n=40  median  150.1 tok/s  pooled  147.9 tok/s  median ttft   136 ms
+  data  n= 8  median  163.6 tok/s  pooled  156.9 tok/s  median ttft   136 ms
+  edit  n=12  median  210.7 tok/s  pooled  215.1 tok/s  median ttft   363 ms
+  prose n=12  median   68.3 tok/s  pooled   69.0 tok/s  median ttft   136 ms
+  tool  n=12  median   78.3 tok/s  pooled   76.6 tok/s  median ttft   309 ms
+  all   n=91  median  139.6 tok/s  pooled  114.3 tok/s  median ttft   136 ms

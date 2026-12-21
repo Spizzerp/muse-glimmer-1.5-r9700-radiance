@@ -1,0 +1,7 @@
+gl-q12s3-S: 91 answers, 49501 tokens, 392.3 s wall
+  code  n=40  median  162.1 tok/s  pooled  159.4 tok/s  median ttft   130 ms
+  data  n= 8  median  212.0 tok/s  pooled  173.3 tok/s  median ttft   130 ms
+  edit  n=12  median  396.3 tok/s  pooled  349.4 tok/s  median ttft   361 ms
+  prose n=12  median   82.2 tok/s  pooled   84.0 tok/s  median ttft   130 ms
+  tool  n=12  median   87.2 tok/s  pooled   87.3 tok/s  median ttft   305 ms
+  all   n=91  median  149.7 tok/s  pooled  132.0 tok/s  median ttft   130 ms
